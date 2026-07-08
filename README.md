@@ -1,1 +1,1 @@
-# Mi-configuraci-n-de-Arch-Linux-y-Mangowm
+# Mis archivos dots
